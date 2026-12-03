@@ -2123,7 +2123,7 @@ function _csdRender(key) {
     var esc = String(c.id).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
     var sel = c.id === st.selectedId ? ' selected' : '';
     var foc = i === st.focusIdx ? ' focused' : '';
-    return '<div class="csd-opt'+sel+foc+'" data-csd-key="'+key+'" data-csd-id="'+esc+'">'+c.label+'</div>';
+    return '<div class="csd-opt'+sel+foc+'" data-csd-key="'+key+'" data-csd-id="'+esc+'" onclick="csdSelect(\''+key+'\',\''+esc+'\')">'+c.label+'</div>';
   }).join('');
 }
 function csdOpen(key) {
